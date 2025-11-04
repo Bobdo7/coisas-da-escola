@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula prática de JavaScript</title>
+</head>
+<body>
+    <center><h1>aula pratica</h1>
+    <button onclick="calcularMedia()">calcular média</button></center>  
+
+    <script>
+        function calcularMedia() {
+            let nota1 = parseFloat(prompt("Digite a primeira nota:"));
+            let nota2 = parseFloat(prompt("Digite a segunda nota:"));
+            let nota3 = parseFloat(prompt("Digite a terceira nota:"));
+            let media = (nota1 + nota2 + nota3) / 3;
+            let mensagem = `a média do aluno é: ${media}`;
+            alert(mensagem);
+        }
+    </script>
+</body>
+</html>
